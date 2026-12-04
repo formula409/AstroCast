@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">AstroCast</string>
+    <string name="widget_title">AstroCast Stargazing</string>
+    <string name="widget_description">Live stargazing weather, cloud cover, haze, temperature, moon phase, sunrise/sunset, and optimal night sky targets.</string>
+    <string name="nav_tonight">Tonight</string>
+    <string name="nav_sky_map">3D Sky</string>
+    <string name="nav_targets">Targets</string>
+    <string name="nav_events">Events</string>
+    <string name="cd_refresh">Refresh stargazing forecast</string>
+    <string name="cd_night_vision">Toggle red night-vision mode</string>
+    <string name="cd_location_picker">Choose observing location</string>
+    <string name="cd_unit_toggle">Switch temperature units</string>
+    <string name="cd_hero_sky">Night sky over mountain observatory</string>
+    <string name="cd_nebula_art">Deep space emission nebula artwork</string>
+    <string name="cd_compass_art">Celestial astrolabe compass artwork</string>
+    <string name="cd_widget_refresh">Refresh home screen widget</string>
+    <string name="pin_widget_success">AstroCast widget added to your home screen.</string>
+    <string name="pin_widget_manual">Long-press your home screen, choose Widgets, and drag AstroCast Stargazing onto your screen.</string>
+    <string name="cd_gps_locate">Use current GPS coordinates</string>
+    <string name="cd_settings">Open app settings</string>
+    <string name="settings_title">App Settings</string>
+    <string name="red_light_mode_title">Red Light Mode</string>
+    <string name="red_light_mode_desc">Shifts the entire UI to deep red wavelengths to preserve your dark-adapted night vision while stargazing.</string>
+    <string name="gps_permission_denied">Location access denied. Using selected observatory — tap GPS anytime to enable.</string>
+    <string name="gps_locating">Acquiring GPS coordinates…</string>
+    <string name="cd_ar_mode">Toggle AR live camera constellation overlay</string>
+    <string name="ar_permission_title">Camera Access for AR Night Sky</string>
+    <string name="ar_permission_desc">Allow camera access to project live constellations, planets, and deep-sky objects directly over your real sky view.</string>
+    <string name="ar_grant_camera">Enable AR Camera</string>
+    <string name="ar_back_to_3d">Back to 3D Dome</string>
+    <string name="trends_24h_title">24-HOUR CLOUD &amp; TEMP TRENDS</string>
+    <string name="cd_hourly_trends_chart">Interactive 24-hour chart showing upcoming cloud cover percentage and temperature trends. Tap or drag horizontally to inspect each hour.</string>
+</resources>

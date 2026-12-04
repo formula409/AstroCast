@@ -1,0 +1,6 @@
+{
+  "name": "AstroCast",
+  "description": "Stargazing weather dashboard, home screen widget, astronomical events tracker, and interactive 3D celestial sphere for night sky enthusiasts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
